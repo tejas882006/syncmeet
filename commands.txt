@@ -1,0 +1,14 @@
+TERMINAL 1
+cd backend
+cp .env.dev.example .env
+npm i
+npm run dev
+
+TERMINAL 2
+cd frontend
+cp .env.dev.example .env
+npm i
+npm run dev
+
+
+# OTP will be logged in the backend terminal; use it for authentication
